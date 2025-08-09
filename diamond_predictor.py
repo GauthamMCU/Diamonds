@@ -1,0 +1,13 @@
+import joblib
+model = joblib.load("diamond_model.pkl")
+carat = float(input("Enter how much carat:"))
+cut = int(input("Enter cut value:"))
+color = int(input("Enter color:"))
+clarity = int(input("Enter clarity:"))
+depth = float(input("Enter diamond depth:"))
+table = float(input("Enter table value:"))
+x1 = float(input("Enter x value:"))
+y1 = float(input("Enter y value:"))
+z1 = float(input("Enter z value:"))
+result = model.predict([[carat,cut,color,clarity,depth,table,x1,y1,z1]])
+print(result)
